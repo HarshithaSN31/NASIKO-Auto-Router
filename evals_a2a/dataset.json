@@ -1,0 +1,332 @@
+{
+  "source_file": "C:\\Users\\HP ZBOOK I7-9TH\\nasiko\\evals_a2a\\sample_conversations.jsonl",
+  "raw_sessions_seen": 15,
+  "valid_tasks_harvested": 15,
+  "tasks": [
+    {
+      "task_id": "task-01",
+      "category": "product-launch",
+      "candidate_input": {
+        "task_id": "task-01",
+        "prompt": "Process this transcript:\n[00:00] Priya: Good morning everyone. Let us review our Q4 product launch timeline and release blockers. Engineering completed load testing yesterday with zero critical bugs, so we are ready to lock our schedule.\n[00:45] Sam: Security review is 90 percent done. I will finish the final penetration test report by Friday, October 16 so compliance can sign off.\n[01:30] Maria: Thanks Sam. On the release engineering side, I need the staging build frozen by Monday, October 19 at 10:00 AM.\n[02:15] Lee: Marketing is aligned. We decided to move the public launch date to October 22 and keep the paid campaign budget at $40,000 across search and developer channels. Priya will send the final executive sign-off email today."
+      },
+      "grading_spec": {
+        "required_terms": [
+          "Priya",
+          "Sam",
+          "Friday",
+          "Maria",
+          "Monday",
+          "Lee",
+          "October 22",
+          "$40,000"
+        ],
+        "reference_answer": "Launch moved to October 22 with $40,000 budget; Sam finishes security review by Friday; Maria needs staging build frozen by Monday; Priya sends sign-off email."
+      }
+    },
+    {
+      "task_id": "task-02",
+      "category": "incident-postmortem",
+      "candidate_input": {
+        "task_id": "task-02",
+        "prompt": "Process this transcript:\n[00:00] Dev: Thanks for joining the incident review. At 08:15 UTC, our authentication service p99 latency spiked to 850ms after we deployed routing config v14.\n[00:50] Ops: We traced the spike to connection pool exhaustion on the primary Redis cluster in us-east-1. Memory usage hit 92 percent and triggered 3 pod restarts.\n[01:40] Dev: Agreed. As an immediate safeguard, Ops will roll back config v14 if p99 latency stays above 500ms after 14:00 IST today.\n[02:30] Ananya: For long-term prevention, I will add an automated load-test gate in CI by Wednesday and update the on-call runbook with Redis pool thresholds before Friday."
+      },
+      "grading_spec": {
+        "required_terms": [
+          "850ms",
+          "v14",
+          "us-east-1",
+          "500ms",
+          "14:00 IST",
+          "Ananya",
+          "Wednesday"
+        ],
+        "reference_answer": "Auth p99 latency spiked to 850ms on config v14 in us-east-1; Ops rolls back v14 if p99 exceeds 500ms after 14:00 IST; Ananya adds CI load-test gate by Wednesday."
+      }
+    },
+    {
+      "task_id": "task-03",
+      "category": "billing-ops",
+      "candidate_input": {
+        "task_id": "task-03",
+        "prompt": "Process this transcript:\n[00:00] Kiran: Let us walk through our high-priority customer billing escalations from this morning's checkout outage.\n[00:40] Meera: First, enterprise customer Acme Corp reported being double-charged $4,900 on invoice INV-8821 during the payment gateway timeout at 09:00 UTC.\n[01:25] Kiran: That is a P0 billing defect. Meera, please verify the duplicate Stripe ledger entry and issue a full $4,900 refund by 16:00 today.\n[02:10] Rohan: Second, we queued 1,240 delayed webhook retries while uptime dipped to 99.94 percent. I will drain the retry queue and publish a status page update by 18:00 UTC."
+      },
+      "grading_spec": {
+        "required_terms": [
+          "Acme Corp",
+          "$4,900",
+          "INV-8821",
+          "Meera",
+          "16:00",
+          "Rohan",
+          "1,240",
+          "18:00 UTC"
+        ],
+        "reference_answer": "P0 billing escalation: Meera verifies and refunds $4,900 on invoice INV-8821 for Acme Corp by 16:00; Rohan drains 1,240 webhook retries and updates status page by 18:00 UTC."
+      }
+    },
+    {
+      "task_id": "task-04",
+      "category": "sprint-planning",
+      "candidate_input": {
+        "task_id": "task-04",
+        "prompt": "Process this transcript:\n[00:00] Neha: Welcome to Sprint 24 planning. Our main goal is shipping the new A2A evaluation dashboard before the November 30 release freeze.\n[00:45] Rahul: QA is currently blocked on the staging database seed script, which fails on foreign key constraints. I own fixing the seed script by 17:00 today so QA can resume.\n[01:35] Vikram: Once staging is unblocked, I will run the end-to-end regression suite and publish the benchmark report by Thursday.\n[02:20] Neha: Great. We also decided to deprecate the legacy v1 metrics endpoint in December and notify all internal teams via Slack tomorrow morning."
+      },
+      "grading_spec": {
+        "required_terms": [
+          "November 30",
+          "Rahul",
+          "17:00",
+          "Vikram",
+          "Thursday",
+          "Neha"
+        ],
+        "reference_answer": "Release freeze is November 30; Rahul fixes staging DB seed script by 17:00 today; Vikram runs regression and publishes benchmark by Thursday; Neha notifies teams of v1 deprecation."
+      }
+    },
+    {
+      "task_id": "task-05",
+      "category": "vendor-review",
+      "candidate_input": {
+        "task_id": "task-05",
+        "prompt": "Process this transcript:\n[00:00] Arjun: Today we are deciding between Vendor Alpha and Vendor Beta for our managed vector search cluster.\n[00:50] Divya: Vendor Alpha quoted $2,400 per month with 99.99 percent SLA and native SOC2 compliance, whereas Vendor Beta is $1,800 per month but lacks multi-region failover.\n[01:45] Arjun: Given our enterprise compliance requirements, we decided to select Vendor Alpha for production and cap initial storage at 500 GB.\n[02:30] Divya: Understood. I will send the signed order form to legal by Tuesday and schedule the migration kickoff with Karthik for next Monday."
+      },
+      "grading_spec": {
+        "required_terms": [
+          "Vendor Alpha",
+          "$2,400",
+          "500 GB",
+          "Divya",
+          "Tuesday",
+          "Karthik",
+          "Monday"
+        ],
+        "reference_answer": "Selected Vendor Alpha at $2,400/month with 500 GB storage cap; Divya sends order form to legal by Tuesday and schedules migration kickoff with Karthik for Monday."
+      }
+    },
+    {
+      "task_id": "task-06",
+      "category": "security-compliance",
+      "candidate_input": {
+        "task_id": "task-06",
+        "prompt": "Process this transcript:\n[00:00] Marcus: Welcome everyone to our monthly security and SOC2 audit status meeting. We have two urgent compliance action items before the external auditors arrive on November 15.\n[00:45] Elena: On the penetration testing side, our external audit team flagged a high-severity cross-site scripting issue in the partner admin portal. I will push the sanitized template patch to production by Thursday, October 29.\n[01:35] Marcus: Perfect. What is our status on offsite backup encryption? Compliance requires automated replication to eu-central-1 with KMS keys rotated every 90 days.\n[02:20] Elena: Backups are fully encrypted and verified. Marcus approved an additional $15,000 security tool budget to purchase real-time runtime monitoring licenses for all Kubernetes worker nodes."
+      },
+      "grading_spec": {
+        "required_terms": [
+          "November 15",
+          "Elena",
+          "Thursday",
+          "October 29",
+          "eu-central-1",
+          "Marcus",
+          "$15,000"
+        ],
+        "reference_answer": "External auditors arrive November 15; Elena patches portal XSS by Thursday, October 29; KMS-encrypted backups replicate to eu-central-1; Marcus approved $15,000 budget for K8s monitoring."
+      }
+    },
+    {
+      "task_id": "task-07",
+      "category": "data-pipeline",
+      "candidate_input": {
+        "task_id": "task-07",
+        "prompt": "Process this transcript:\n[00:00] Tara: Good morning data platform team. Our real-time event ingestion lag on the clickstream topic reached an all-time high of 42 minutes during peak morning traffic.\n[00:50] Carlos: I analyzed the Kafka broker metrics. The consumer group stalled because partitions 4 and 7 suffered repeated rebalancing errors after we scaled up the ingestion cluster to 12 million events per hour.\n[01:40] Tara: That explains the delay in our daily executive dashboards. Carlos, what is the mitigation plan to keep pipeline latency under 5 minutes?\n[02:30] Carlos: I will reconfigure the Kafka partition keys, tune the Parquet compaction job on S3, and deploy the new consumer group at 04:00 UTC tomorrow. Tara will monitor accuracy to ensure we maintain 99.95 percent data fidelity."
+      },
+      "grading_spec": {
+        "required_terms": [
+          "42 minutes",
+          "Carlos",
+          "12 million",
+          "Tara",
+          "5 minutes",
+          "04:00 UTC",
+          "99.95 percent"
+        ],
+        "reference_answer": "Ingestion lag peaked at 42 minutes during 12 million events/hr spike; Carlos reconfigures Kafka partitions and deploys consumer update at 04:00 UTC to achieve under 5 minutes latency; Tara verifies 99.95% data fidelity."
+      }
+    },
+    {
+      "task_id": "task-08",
+      "category": "customer-success",
+      "candidate_input": {
+        "task_id": "task-08",
+        "prompt": "Process this transcript:\n[00:00] Sophia: Thanks for hopping on this emergency client review. Enterprise customer MegaRetail reported a critical SLA breach after our search API suffered 45 minutes of partial degradation yesterday.\n[00:50] David: Under our master services agreement, this breach triggers a contractual SLA penalty credit of $12,500 on their upcoming November billing cycle.\n[01:40] Sophia: We cannot afford to risk their annual contract renewal. David, please schedule a remediation briefing with their VP of Technology by Thursday at 15:00 EST.\n[02:25] David: Agreed. I will also assign a dedicated technical account manager to their account starting next Monday and provide a root cause analysis document before our Friday status check."
+      },
+      "grading_spec": {
+        "required_terms": [
+          "MegaRetail",
+          "45 minutes",
+          "$12,500",
+          "David",
+          "Thursday",
+          "15:00 EST",
+          "Sophia",
+          "Monday",
+          "Friday"
+        ],
+        "reference_answer": "MegaRetail experienced 45-minute search degradation incurring a $12,500 SLA penalty credit; David schedules client briefing for Thursday at 15:00 EST and assigns dedicated TAM by Monday; RCA due before Friday."
+      }
+    },
+    {
+      "task_id": "task-09",
+      "category": "infrastructure-migration",
+      "candidate_input": {
+        "task_id": "task-09",
+        "prompt": "Process this transcript:\n[00:00] Alex: Welcome to the EKS cluster upgrade sync. We are preparing to transition our core production clusters from Kubernetes version 1.28 to version 1.30 across all three regions.\n[00:45] Maya: Staging tests passed without issues, but we discovered a node drain timeout bug in our custom ingress controller when running under Terraform module v3.2.\n[01:35] Alex: That is a potential blocker. Maya, please upgrade the ingress controller helm chart and run the synthetic drain test in our sandbox by Friday.\n[02:20] Maya: Will do. Once verified, we will execute the live production cluster rolling upgrade this Saturday at 22:00 UTC. Alex will maintain active command center coverage during the 4-hour maintenance window."
+      },
+      "grading_spec": {
+        "required_terms": [
+          "1.28",
+          "1.30",
+          "Maya",
+          "v3.2",
+          "Alex",
+          "Friday",
+          "Saturday",
+          "22:00 UTC"
+        ],
+        "reference_answer": "Upgrading production EKS from 1.28 to 1.30; Maya tests ingress helm chart fix for Terraform v3.2 drain issue by Friday; live cluster upgrade scheduled for Saturday at 22:00 UTC with Alex covering command center."
+      }
+    },
+    {
+      "task_id": "task-10",
+      "category": "mobile-release",
+      "candidate_input": {
+        "task_id": "task-10",
+        "prompt": "Process this transcript:\n[00:00] Chloe: Let us address the status of our v4.2 mobile release. Apple App Store review rejected our iOS submission this morning due to missing camera permission usage description strings in Info.plist.\n[00:50] Jordan: That was an oversight in the new barcode scanner component. I have already updated the privacy strings and rebuilt the iOS package as build 814.\n[01:40] Chloe: How is our Android release looking on Google Play?\n[02:20] Jordan: Android build 412 has completed 50 percent staged rollout with a crash-free session rate of 99.82 percent. Chloe will submit the revised iOS build 814 to Apple review by 14:00 today, and we will promote both platforms to 100 percent rollout on October 28."
+      },
+      "grading_spec": {
+        "required_terms": [
+          "v4.2",
+          "Apple",
+          "Info.plist",
+          "Jordan",
+          "build 814",
+          "Android",
+          "build 412",
+          "Chloe",
+          "14:00",
+          "October 28"
+        ],
+        "reference_answer": "iOS v4.2 rejected by Apple over Info.plist camera permission; Jordan created build 814; Android build 412 has 99.82% crash-free rate; Chloe resubmits iOS by 14:00 today; full rollout planned for October 28."
+      }
+    },
+    {
+      "task_id": "task-11",
+      "category": "ai-model-tuning",
+      "candidate_input": {
+        "task_id": "task-11",
+        "prompt": "Process this transcript:\n[00:00] Nina: Welcome to our AI platform architecture review. We are evaluating local LLM inference options to replace our expensive commercial API for ticket categorization.\n[00:50] Sanjay: We evaluated a fine-tuned 70B parameter model using 4-bit AWQ quantization. Benchmarks showed p95 inference latency dropped to 310ms while classification accuracy reached 94.6 percent across 5,000 customer tickets.\n[01:45] Nina: That satisfies our latency requirement of under 400ms. What hardware resources will we need to provision in our cloud cluster?\n[02:35] Sanjay: We will deploy 4 instances with dual Nvidia H100 GPUs. Nina will submit the cloud reservation ticket by Wednesday, and Sanjay will finalize the Triton model serving pipeline before Friday at 17:00 CET."
+      },
+      "grading_spec": {
+        "required_terms": [
+          "70B",
+          "4-bit",
+          "310ms",
+          "94.6 percent",
+          "Nina",
+          "400ms",
+          "H100",
+          "Wednesday",
+          "Sanjay",
+          "Friday",
+          "17:00 CET"
+        ],
+        "reference_answer": "Fine-tuned 70B model with 4-bit AWQ achieved 310ms p95 latency and 94.6% accuracy; deploying on 4 dual-H100 instances; Nina reserves GPUs by Wednesday; Sanjay completes Triton deployment by Friday at 17:00 CET."
+      }
+    },
+    {
+      "task_id": "task-12",
+      "category": "api-gateway-refactor",
+      "candidate_input": {
+        "task_id": "task-12",
+        "prompt": "Process this transcript:\n[00:00] Leo: Today we are reviewing the edge API gateway refactoring and distributed rate limiting architecture.\n[00:45] Fatima: Our current in-memory token bucket implementation dropped approximately 3,200 valid API requests during the flash sale traffic surge of 15,000 requests per second last weekend.\n[01:35] Leo: We must replace that with a centralized Redis-backed EnvoyFilter rate limiter before the holiday shopping season.\n[02:25] Fatima: Agreed. I will configure the Envoy rate-limiting service with a tiered threshold of 500 requests per minute for standard tiers and 5,000 for enterprise clients. Leo will review the pull request by Thursday, and we will deploy the gateway update on November 5 at 03:00 UTC."
+      },
+      "grading_spec": {
+        "required_terms": [
+          "Fatima",
+          "3,200",
+          "15,000",
+          "Leo",
+          "EnvoyFilter",
+          "500",
+          "5,000",
+          "Thursday",
+          "November 5",
+          "03:00 UTC"
+        ],
+        "reference_answer": "Traffic surge of 15,000 req/s caused 3,200 dropped requests; Fatima configures Redis-backed EnvoyFilter with 500/min standard and 5,000/min enterprise limits; Leo reviews PR by Thursday; deployment scheduled for November 5 at 03:00 UTC."
+      }
+    },
+    {
+      "task_id": "task-13",
+      "category": "finance-quarterly-close",
+      "candidate_input": {
+        "task_id": "task-13",
+        "prompt": "Process this transcript:\n[00:00] Rachel: Thanks for joining the FinOps quarterly infrastructure spend review. Our cloud compute expenditures exceeded our Q3 budget forecast by $68,000, primarily driven by unreserved on-demand GPU instances in us-west-2.\n[00:50] Kenji: I audited our compute footprint. We had 24 unattached EBS volumes costing $3,400 per month and several forgotten development clusters running continuously over weekends.\n[01:45] Rachel: We need immediate cost containment. What is our plan to achieve our target of 85 percent reserved instance coverage?\n[02:35] Kenji: I will terminate the idle volumes and configure auto-shutdown schedules for development environments today. Rachel will approve the 1-year Savings Plan commitment of $22,000 per month by Monday at 11:00 PST."
+      },
+      "grading_spec": {
+        "required_terms": [
+          "Rachel",
+          "$68,000",
+          "us-west-2",
+          "Kenji",
+          "24",
+          "$3,400",
+          "85 percent",
+          "$22,000",
+          "Monday",
+          "11:00 PST"
+        ],
+        "reference_answer": "Q3 cloud budget exceeded by $68,000 in us-west-2; Kenji terminates 24 unattached volumes saving $3,400/month and sets dev auto-shutdown; Rachel approves $22,000/month Savings Plan by Monday 11:00 PST to reach 85% RI coverage."
+      }
+    },
+    {
+      "task_id": "task-14",
+      "category": "onboarding-automation",
+      "candidate_input": {
+        "task_id": "task-14",
+        "prompt": "Process this transcript:\n[00:00] Derek: Let us review the corporate identity management and automated user onboarding milestone.\n[00:45] Aaliyah: We completed the SCIM v2 integration between Okta and our internal customer portal. However, automated directory synchronization timed out when syncing customer accounts with more than 1,500 active employees.\n[01:35] Derek: That directly impacts our upcoming onboarding of Global Logistics Corp, who has 3,200 employee seats starting on December 1.\n[02:25] Aaliyah: The bottleneck is our bulk user provisioning webhook, which was executing sequential database inserts. I rewritten the webhook handler to batch inserts in chunks of 100 users. Derek will test the batch endpoint with synthetic profiles by Tuesday, and Aaliyah will push the update to production on Wednesday at 16:30 GMT."
+      },
+      "grading_spec": {
+        "required_terms": [
+          "Derek",
+          "Aaliyah",
+          "SCIM",
+          "Okta",
+          "1,500",
+          "Global Logistics Corp",
+          "3,200",
+          "December 1",
+          "100",
+          "Tuesday",
+          "Wednesday",
+          "16:30 GMT"
+        ],
+        "reference_answer": "Okta SCIM sync timed out on >1,500 users, blocking Global Logistics Corp's 3,200 seats for December 1; Aaliyah rewrote webhook to batch inserts in chunks of 100; Derek tests by Tuesday; production release Wednesday at 16:30 GMT."
+      }
+    },
+    {
+      "task_id": "task-15",
+      "category": "disaster-recovery",
+      "candidate_input": {
+        "task_id": "task-15",
+        "prompt": "Process this transcript:\n[00:00] Nadia: Welcome everyone to our annual disaster recovery planning session. Regulatory compliance mandates that our core transactional banking platform prove an RTO under 15 minutes and an RPO under 60 seconds during regional outages.\n[00:50] Brian: During our simulated failover from us-east-1 to us-west-2 last week, primary database replication lagged by 85 seconds, which violated our contractual SLA.\n[01:45] Nadia: We must resolve that synchronization delay before our formal audit next month. Brian, what configuration changes are required for Aurora Global Database?\n[02:35] Brian: We need to enable managed write forwarding and optimize network MTU settings across regions. Nadia will sign off on the DR execution playbook by Friday, and we will conduct the live multi-region failover drill on November 18 at 02:00 UTC."
+      },
+      "grading_spec": {
+        "required_terms": [
+          "Nadia",
+          "15 minutes",
+          "60 seconds",
+          "Brian",
+          "us-east-1",
+          "us-west-2",
+          "85 seconds",
+          "Friday",
+          "November 18",
+          "02:00 UTC"
+        ],
+        "reference_answer": "Banking platform must prove 15-minute RTO and 60-second RPO; failover to us-west-2 showed 85-second replication lag; Brian optimizes Aurora Global Database settings; Nadia signs off playbook by Friday; live drill scheduled for November 18 at 02:00 UTC."
+      }
+    }
+  ]
+}

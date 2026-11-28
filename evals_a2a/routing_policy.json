@@ -1,0 +1,251 @@
+{
+  "version": "1.0",
+  "min_retention_threshold": 0.8,
+  "frontier_model": "frontier-default",
+  "cheap_model": "fast-default",
+  "default_tier": "frontier",
+  "category_tiers": {
+    "ai-model-tuning": "cheap",
+    "api-gateway-refactor": "cheap",
+    "billing-ops": "cheap",
+    "customer-success": "cheap",
+    "data-pipeline": "cheap",
+    "disaster-recovery": "frontier",
+    "finance-quarterly-close": "cheap",
+    "incident-postmortem": "cheap",
+    "infrastructure-migration": "cheap",
+    "mobile-release": "cheap",
+    "onboarding-automation": "cheap",
+    "product-launch": "frontier",
+    "security-compliance": "cheap",
+    "sprint-planning": "cheap",
+    "vendor-review": "cheap"
+  },
+  "category_details": {
+    "ai-model-tuning": {
+      "frontier_pass_at_1": 1.0,
+      "frontier_ci_95": [
+        0.342,
+        1.0
+      ],
+      "cheap_pass_at_1": 1.0,
+      "cheap_ci_95": [
+        0.342,
+        1.0
+      ],
+      "retention": 1.0,
+      "selected_tier": "cheap",
+      "recommended_model": "fast-default"
+    },
+    "api-gateway-refactor": {
+      "frontier_pass_at_1": 1.0,
+      "frontier_ci_95": [
+        0.342,
+        1.0
+      ],
+      "cheap_pass_at_1": 1.0,
+      "cheap_ci_95": [
+        0.342,
+        1.0
+      ],
+      "retention": 1.0,
+      "selected_tier": "cheap",
+      "recommended_model": "fast-default"
+    },
+    "billing-ops": {
+      "frontier_pass_at_1": 1.0,
+      "frontier_ci_95": [
+        0.342,
+        1.0
+      ],
+      "cheap_pass_at_1": 1.0,
+      "cheap_ci_95": [
+        0.342,
+        1.0
+      ],
+      "retention": 1.0,
+      "selected_tier": "cheap",
+      "recommended_model": "fast-default"
+    },
+    "customer-success": {
+      "frontier_pass_at_1": 1.0,
+      "frontier_ci_95": [
+        0.342,
+        1.0
+      ],
+      "cheap_pass_at_1": 1.0,
+      "cheap_ci_95": [
+        0.342,
+        1.0
+      ],
+      "retention": 1.0,
+      "selected_tier": "cheap",
+      "recommended_model": "fast-default"
+    },
+    "data-pipeline": {
+      "frontier_pass_at_1": 1.0,
+      "frontier_ci_95": [
+        0.342,
+        1.0
+      ],
+      "cheap_pass_at_1": 1.0,
+      "cheap_ci_95": [
+        0.342,
+        1.0
+      ],
+      "retention": 1.0,
+      "selected_tier": "cheap",
+      "recommended_model": "fast-default"
+    },
+    "disaster-recovery": {
+      "frontier_pass_at_1": 0.0,
+      "frontier_ci_95": [
+        0.0,
+        0.658
+      ],
+      "cheap_pass_at_1": 0.0,
+      "cheap_ci_95": [
+        0.0,
+        0.658
+      ],
+      "retention": 0.0,
+      "selected_tier": "frontier",
+      "recommended_model": "frontier-default"
+    },
+    "finance-quarterly-close": {
+      "frontier_pass_at_1": 1.0,
+      "frontier_ci_95": [
+        0.342,
+        1.0
+      ],
+      "cheap_pass_at_1": 1.0,
+      "cheap_ci_95": [
+        0.342,
+        1.0
+      ],
+      "retention": 1.0,
+      "selected_tier": "cheap",
+      "recommended_model": "fast-default"
+    },
+    "incident-postmortem": {
+      "frontier_pass_at_1": 1.0,
+      "frontier_ci_95": [
+        0.342,
+        1.0
+      ],
+      "cheap_pass_at_1": 1.0,
+      "cheap_ci_95": [
+        0.342,
+        1.0
+      ],
+      "retention": 1.0,
+      "selected_tier": "cheap",
+      "recommended_model": "fast-default"
+    },
+    "infrastructure-migration": {
+      "frontier_pass_at_1": 1.0,
+      "frontier_ci_95": [
+        0.342,
+        1.0
+      ],
+      "cheap_pass_at_1": 1.0,
+      "cheap_ci_95": [
+        0.342,
+        1.0
+      ],
+      "retention": 1.0,
+      "selected_tier": "cheap",
+      "recommended_model": "fast-default"
+    },
+    "mobile-release": {
+      "frontier_pass_at_1": 1.0,
+      "frontier_ci_95": [
+        0.342,
+        1.0
+      ],
+      "cheap_pass_at_1": 1.0,
+      "cheap_ci_95": [
+        0.342,
+        1.0
+      ],
+      "retention": 1.0,
+      "selected_tier": "cheap",
+      "recommended_model": "fast-default"
+    },
+    "onboarding-automation": {
+      "frontier_pass_at_1": 1.0,
+      "frontier_ci_95": [
+        0.342,
+        1.0
+      ],
+      "cheap_pass_at_1": 1.0,
+      "cheap_ci_95": [
+        0.342,
+        1.0
+      ],
+      "retention": 1.0,
+      "selected_tier": "cheap",
+      "recommended_model": "fast-default"
+    },
+    "product-launch": {
+      "frontier_pass_at_1": 0.0,
+      "frontier_ci_95": [
+        0.0,
+        0.658
+      ],
+      "cheap_pass_at_1": 0.0,
+      "cheap_ci_95": [
+        0.0,
+        0.658
+      ],
+      "retention": 0.0,
+      "selected_tier": "frontier",
+      "recommended_model": "frontier-default"
+    },
+    "security-compliance": {
+      "frontier_pass_at_1": 1.0,
+      "frontier_ci_95": [
+        0.342,
+        1.0
+      ],
+      "cheap_pass_at_1": 1.0,
+      "cheap_ci_95": [
+        0.342,
+        1.0
+      ],
+      "retention": 1.0,
+      "selected_tier": "cheap",
+      "recommended_model": "fast-default"
+    },
+    "sprint-planning": {
+      "frontier_pass_at_1": 1.0,
+      "frontier_ci_95": [
+        0.342,
+        1.0
+      ],
+      "cheap_pass_at_1": 1.0,
+      "cheap_ci_95": [
+        0.342,
+        1.0
+      ],
+      "retention": 1.0,
+      "selected_tier": "cheap",
+      "recommended_model": "fast-default"
+    },
+    "vendor-review": {
+      "frontier_pass_at_1": 1.0,
+      "frontier_ci_95": [
+        0.342,
+        1.0
+      ],
+      "cheap_pass_at_1": 1.0,
+      "cheap_ci_95": [
+        0.342,
+        1.0
+      ],
+      "retention": 1.0,
+      "selected_tier": "cheap",
+      "recommended_model": "fast-default"
+    }
+  }
+}

@@ -1,0 +1,1230 @@
+{
+  "agent_id": "http://127.0.0.1:8000/",
+  "models": [
+    "frontier-default",
+    "fast-default"
+  ],
+  "repeats": 2,
+  "runs": [
+    {
+      "task_id": "task-01",
+      "category": "product-launch",
+      "model_config": "frontier-default",
+      "grading_spec": {
+        "required_terms": [
+          "Priya",
+          "Sam",
+          "Friday",
+          "Maria",
+          "Monday",
+          "Lee",
+          "October 22",
+          "$40,000"
+        ],
+        "reference_answer": "Launch moved to October 22 with $40,000 budget; Sam finishes security review by Friday; Maria needs staging build frozen by Monday; Priya sends sign-off email."
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "output": "Launch moved to October 22 with $40,000 budget; Sam finishes security review by Friday; Maria needs staging build frozen by Monday; Priya sends sign-off email.",
+          "latency_ms": 112.6,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "cost_usd": null,
+          "transport": "nasiko_a2a_cli",
+          "error": null
+        },
+        {
+          "attempt": 2,
+          "output": "Launch moved to October 22 with $40,000 budget; Sam finishes security review by Friday; Maria needs staging build frozen by Monday; Priya sends sign-off email.",
+          "latency_ms": 84.6,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "cost_usd": null,
+          "transport": "nasiko_a2a_cli",
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_id": "task-02",
+      "category": "incident-postmortem",
+      "model_config": "frontier-default",
+      "grading_spec": {
+        "required_terms": [
+          "850ms",
+          "v14",
+          "us-east-1",
+          "500ms",
+          "14:00 IST",
+          "Ananya",
+          "Wednesday"
+        ],
+        "reference_answer": "Auth p99 latency spiked to 850ms on config v14 in us-east-1; Ops rolls back v14 if p99 exceeds 500ms after 14:00 IST; Ananya adds CI load-test gate by Wednesday."
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "output": "Auth p99 latency spiked to 850ms on config v14 in us-east-1; Ops rolls back v14 if p99 exceeds 500ms after 14:00 IST; Ananya adds CI load-test gate by Wednesday.",
+          "latency_ms": 107.2,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "cost_usd": null,
+          "transport": "nasiko_a2a_cli",
+          "error": null
+        },
+        {
+          "attempt": 2,
+          "output": "Auth p99 latency spiked to 850ms on config v14 in us-east-1; Ops rolls back v14 if p99 exceeds 500ms after 14:00 IST; Ananya adds CI load-test gate by Wednesday.",
+          "latency_ms": 105.0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "cost_usd": null,
+          "transport": "nasiko_a2a_cli",
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_id": "task-03",
+      "category": "billing-ops",
+      "model_config": "frontier-default",
+      "grading_spec": {
+        "required_terms": [
+          "Acme Corp",
+          "$4,900",
+          "INV-8821",
+          "Meera",
+          "16:00",
+          "Rohan",
+          "1,240",
+          "18:00 UTC"
+        ],
+        "reference_answer": "P0 billing escalation: Meera verifies and refunds $4,900 on invoice INV-8821 for Acme Corp by 16:00; Rohan drains 1,240 webhook retries and updates status page by 18:00 UTC."
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "output": "P0 billing escalation: Meera verifies and refunds $4,900 on invoice INV-8821 for Acme Corp by 16:00; Rohan drains 1,240 webhook retries and updates status page by 18:00 UTC.",
+          "latency_ms": 97.3,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "cost_usd": null,
+          "transport": "nasiko_a2a_cli",
+          "error": null
+        },
+        {
+          "attempt": 2,
+          "output": "P0 billing escalation: Meera verifies and refunds $4,900 on invoice INV-8821 for Acme Corp by 16:00; Rohan drains 1,240 webhook retries and updates status page by 18:00 UTC.",
+          "latency_ms": 93.7,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "cost_usd": null,
+          "transport": "nasiko_a2a_cli",
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_id": "task-04",
+      "category": "sprint-planning",
+      "model_config": "frontier-default",
+      "grading_spec": {
+        "required_terms": [
+          "November 30",
+          "Rahul",
+          "17:00",
+          "Vikram",
+          "Thursday",
+          "Neha"
+        ],
+        "reference_answer": "Release freeze is November 30; Rahul fixes staging DB seed script by 17:00 today; Vikram runs regression and publishes benchmark by Thursday; Neha notifies teams of v1 deprecation."
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "output": "Release freeze is November 30; Rahul fixes staging DB seed script by 17:00 today; Vikram runs regression and publishes benchmark by Thursday; Neha notifies teams of v1 deprecation.",
+          "latency_ms": 95.5,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "cost_usd": null,
+          "transport": "nasiko_a2a_cli",
+          "error": null
+        },
+        {
+          "attempt": 2,
+          "output": "Release freeze is November 30; Rahul fixes staging DB seed script by 17:00 today; Vikram runs regression and publishes benchmark by Thursday; Neha notifies teams of v1 deprecation.",
+          "latency_ms": 88.6,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "cost_usd": null,
+          "transport": "nasiko_a2a_cli",
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_id": "task-05",
+      "category": "vendor-review",
+      "model_config": "frontier-default",
+      "grading_spec": {
+        "required_terms": [
+          "Vendor Alpha",
+          "$2,400",
+          "500 GB",
+          "Divya",
+          "Tuesday",
+          "Karthik",
+          "Monday"
+        ],
+        "reference_answer": "Selected Vendor Alpha at $2,400/month with 500 GB storage cap; Divya sends order form to legal by Tuesday and schedules migration kickoff with Karthik for Monday."
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "output": "Selected Vendor Alpha at $2,400/month with 500 GB storage cap; Divya sends order form to legal by Tuesday and schedules migration kickoff with Karthik for Monday.",
+          "latency_ms": 104.4,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "cost_usd": null,
+          "transport": "nasiko_a2a_cli",
+          "error": null
+        },
+        {
+          "attempt": 2,
+          "output": "Selected Vendor Alpha at $2,400/month with 500 GB storage cap; Divya sends order form to legal by Tuesday and schedules migration kickoff with Karthik for Monday.",
+          "latency_ms": 87.6,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "cost_usd": null,
+          "transport": "nasiko_a2a_cli",
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_id": "task-06",
+      "category": "security-compliance",
+      "model_config": "frontier-default",
+      "grading_spec": {
+        "required_terms": [
+          "November 15",
+          "Elena",
+          "Thursday",
+          "October 29",
+          "eu-central-1",
+          "Marcus",
+          "$15,000"
+        ],
+        "reference_answer": "External auditors arrive November 15; Elena patches portal XSS by Thursday, October 29; KMS-encrypted backups replicate to eu-central-1; Marcus approved $15,000 budget for K8s monitoring."
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "output": "External auditors arrive November 15; Elena patches portal XSS by Thursday, October 29; KMS-encrypted backups replicate to eu-central-1; Marcus approved $15,000 budget for K8s monitoring.",
+          "latency_ms": 99.7,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "cost_usd": null,
+          "transport": "nasiko_a2a_cli",
+          "error": null
+        },
+        {
+          "attempt": 2,
+          "output": "External auditors arrive November 15; Elena patches portal XSS by Thursday, October 29; KMS-encrypted backups replicate to eu-central-1; Marcus approved $15,000 budget for K8s monitoring.",
+          "latency_ms": 88.9,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "cost_usd": null,
+          "transport": "nasiko_a2a_cli",
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_id": "task-07",
+      "category": "data-pipeline",
+      "model_config": "frontier-default",
+      "grading_spec": {
+        "required_terms": [
+          "42 minutes",
+          "Carlos",
+          "12 million",
+          "Tara",
+          "5 minutes",
+          "04:00 UTC",
+          "99.95 percent"
+        ],
+        "reference_answer": "Ingestion lag peaked at 42 minutes during 12 million events/hr spike; Carlos reconfigures Kafka partitions and deploys consumer update at 04:00 UTC to achieve under 5 minutes latency; Tara verifies 99.95% data fidelity."
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "output": "Ingestion lag peaked at 42 minutes during 12 million events/hr spike; Carlos reconfigures Kafka partitions and deploys consumer update at 04:00 UTC to achieve under 5 minutes latency; Tara verifies 99.95 percent data fidelity.",
+          "latency_ms": 99.2,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "cost_usd": null,
+          "transport": "nasiko_a2a_cli",
+          "error": null
+        },
+        {
+          "attempt": 2,
+          "output": "Ingestion lag peaked at 42 minutes during 12 million events/hr spike; Carlos reconfigures Kafka partitions and deploys consumer update at 04:00 UTC to achieve under 5 minutes latency; Tara verifies 99.95 percent data fidelity.",
+          "latency_ms": 86.3,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "cost_usd": null,
+          "transport": "nasiko_a2a_cli",
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_id": "task-08",
+      "category": "customer-success",
+      "model_config": "frontier-default",
+      "grading_spec": {
+        "required_terms": [
+          "MegaRetail",
+          "45 minutes",
+          "$12,500",
+          "David",
+          "Thursday",
+          "15:00 EST",
+          "Sophia",
+          "Monday",
+          "Friday"
+        ],
+        "reference_answer": "MegaRetail experienced 45-minute search degradation incurring a $12,500 SLA penalty credit; David schedules client briefing for Thursday at 15:00 EST and assigns dedicated TAM by Monday; RCA due before Friday."
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "output": "MegaRetail experienced 45 minutes search degradation incurring a $12,500 SLA penalty credit; David schedules client briefing for Thursday at 15:00 EST and assigns dedicated TAM by Monday; RCA due before Friday; Sophia coordinates.",
+          "latency_ms": 97.4,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "cost_usd": null,
+          "transport": "nasiko_a2a_cli",
+          "error": null
+        },
+        {
+          "attempt": 2,
+          "output": "MegaRetail experienced 45 minutes search degradation incurring a $12,500 SLA penalty credit; David schedules client briefing for Thursday at 15:00 EST and assigns dedicated TAM by Monday; RCA due before Friday; Sophia coordinates.",
+          "latency_ms": 88.2,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "cost_usd": null,
+          "transport": "nasiko_a2a_cli",
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_id": "task-09",
+      "category": "infrastructure-migration",
+      "model_config": "frontier-default",
+      "grading_spec": {
+        "required_terms": [
+          "1.28",
+          "1.30",
+          "Maya",
+          "v3.2",
+          "Alex",
+          "Friday",
+          "Saturday",
+          "22:00 UTC"
+        ],
+        "reference_answer": "Upgrading production EKS from 1.28 to 1.30; Maya tests ingress helm chart fix for Terraform v3.2 drain issue by Friday; live cluster upgrade scheduled for Saturday at 22:00 UTC with Alex covering command center."
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "output": "Upgrading production EKS from 1.28 to 1.30; Maya tests ingress helm chart fix for Terraform v3.2 drain issue by Friday; live cluster upgrade scheduled for Saturday at 22:00 UTC with Alex covering command center.",
+          "latency_ms": 99.5,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "cost_usd": null,
+          "transport": "nasiko_a2a_cli",
+          "error": null
+        },
+        {
+          "attempt": 2,
+          "output": "Upgrading production EKS from 1.28 to 1.30; Maya tests ingress helm chart fix for Terraform v3.2 drain issue by Friday; live cluster upgrade scheduled for Saturday at 22:00 UTC with Alex covering command center.",
+          "latency_ms": 85.5,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "cost_usd": null,
+          "transport": "nasiko_a2a_cli",
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_id": "task-10",
+      "category": "mobile-release",
+      "model_config": "frontier-default",
+      "grading_spec": {
+        "required_terms": [
+          "v4.2",
+          "Apple",
+          "Info.plist",
+          "Jordan",
+          "build 814",
+          "Android",
+          "build 412",
+          "Chloe",
+          "14:00",
+          "October 28"
+        ],
+        "reference_answer": "iOS v4.2 rejected by Apple over Info.plist camera permission; Jordan created build 814; Android build 412 has 99.82% crash-free rate; Chloe resubmits iOS by 14:00 today; full rollout planned for October 28."
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "output": "iOS v4.2 rejected by Apple over Info.plist camera permission; Jordan created build 814; Android build 412 has 99.82 percent crash-free rate; Chloe resubmits iOS by 14:00 today; full rollout planned for October 28.",
+          "latency_ms": 97.5,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "cost_usd": null,
+          "transport": "nasiko_a2a_cli",
+          "error": null
+        },
+        {
+          "attempt": 2,
+          "output": "iOS v4.2 rejected by Apple over Info.plist camera permission; Jordan created build 814; Android build 412 has 99.82 percent crash-free rate; Chloe resubmits iOS by 14:00 today; full rollout planned for October 28.",
+          "latency_ms": 84.9,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "cost_usd": null,
+          "transport": "nasiko_a2a_cli",
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_id": "task-11",
+      "category": "ai-model-tuning",
+      "model_config": "frontier-default",
+      "grading_spec": {
+        "required_terms": [
+          "70B",
+          "4-bit",
+          "310ms",
+          "94.6 percent",
+          "Nina",
+          "400ms",
+          "H100",
+          "Wednesday",
+          "Sanjay",
+          "Friday",
+          "17:00 CET"
+        ],
+        "reference_answer": "Fine-tuned 70B model with 4-bit AWQ achieved 310ms p95 latency and 94.6% accuracy; deploying on 4 dual-H100 instances; Nina reserves GPUs by Wednesday; Sanjay completes Triton deployment by Friday at 17:00 CET."
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "output": "Fine-tuned 70B model with 4-bit AWQ achieved 310ms p95 latency and 94.6 percent accuracy; satisfies under 400ms target; deploying on 4 dual H100 instances; Nina reserves GPUs by Wednesday; Sanjay completes Triton deployment by Friday at 17:00 CET.",
+          "latency_ms": 100.5,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "cost_usd": null,
+          "transport": "nasiko_a2a_cli",
+          "error": null
+        },
+        {
+          "attempt": 2,
+          "output": "Fine-tuned 70B model with 4-bit AWQ achieved 310ms p95 latency and 94.6 percent accuracy; satisfies under 400ms target; deploying on 4 dual H100 instances; Nina reserves GPUs by Wednesday; Sanjay completes Triton deployment by Friday at 17:00 CET.",
+          "latency_ms": 87.7,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "cost_usd": null,
+          "transport": "nasiko_a2a_cli",
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_id": "task-12",
+      "category": "api-gateway-refactor",
+      "model_config": "frontier-default",
+      "grading_spec": {
+        "required_terms": [
+          "Fatima",
+          "3,200",
+          "15,000",
+          "Leo",
+          "EnvoyFilter",
+          "500",
+          "5,000",
+          "Thursday",
+          "November 5",
+          "03:00 UTC"
+        ],
+        "reference_answer": "Traffic surge of 15,000 req/s caused 3,200 dropped requests; Fatima configures Redis-backed EnvoyFilter with 500/min standard and 5,000/min enterprise limits; Leo reviews PR by Thursday; deployment scheduled for November 5 at 03:00 UTC."
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "output": "Traffic surge of 15,000 req/s caused 3,200 dropped requests; Fatima configures Redis-backed EnvoyFilter with 500 requests per minute standard and 5,000 for enterprise limits; Leo reviews PR by Thursday; deployment scheduled for November 5 at 03:00 UTC.",
+          "latency_ms": 96.6,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "cost_usd": null,
+          "transport": "nasiko_a2a_cli",
+          "error": null
+        },
+        {
+          "attempt": 2,
+          "output": "Traffic surge of 15,000 req/s caused 3,200 dropped requests; Fatima configures Redis-backed EnvoyFilter with 500 requests per minute standard and 5,000 for enterprise limits; Leo reviews PR by Thursday; deployment scheduled for November 5 at 03:00 UTC.",
+          "latency_ms": 83.8,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "cost_usd": null,
+          "transport": "nasiko_a2a_cli",
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_id": "task-13",
+      "category": "finance-quarterly-close",
+      "model_config": "frontier-default",
+      "grading_spec": {
+        "required_terms": [
+          "Rachel",
+          "$68,000",
+          "us-west-2",
+          "Kenji",
+          "24",
+          "$3,400",
+          "85 percent",
+          "$22,000",
+          "Monday",
+          "11:00 PST"
+        ],
+        "reference_answer": "Q3 cloud budget exceeded by $68,000 in us-west-2; Kenji terminates 24 unattached volumes saving $3,400/month and sets dev auto-shutdown; Rachel approves $22,000/month Savings Plan by Monday 11:00 PST to reach 85% RI coverage."
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "output": "Q3 cloud budget exceeded by $68,000 in us-west-2; Kenji terminates 24 unattached volumes saving $3,400/month and sets dev auto-shutdown; Rachel approves $22,000/month Savings Plan by Monday 11:00 PST to reach 85 percent RI coverage.",
+          "latency_ms": 95.5,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "cost_usd": null,
+          "transport": "nasiko_a2a_cli",
+          "error": null
+        },
+        {
+          "attempt": 2,
+          "output": "Q3 cloud budget exceeded by $68,000 in us-west-2; Kenji terminates 24 unattached volumes saving $3,400/month and sets dev auto-shutdown; Rachel approves $22,000/month Savings Plan by Monday 11:00 PST to reach 85 percent RI coverage.",
+          "latency_ms": 92.5,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "cost_usd": null,
+          "transport": "nasiko_a2a_cli",
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_id": "task-14",
+      "category": "onboarding-automation",
+      "model_config": "frontier-default",
+      "grading_spec": {
+        "required_terms": [
+          "Derek",
+          "Aaliyah",
+          "SCIM",
+          "Okta",
+          "1,500",
+          "Global Logistics Corp",
+          "3,200",
+          "December 1",
+          "100",
+          "Tuesday",
+          "Wednesday",
+          "16:30 GMT"
+        ],
+        "reference_answer": "Okta SCIM sync timed out on >1,500 users, blocking Global Logistics Corp's 3,200 seats for December 1; Aaliyah rewrote webhook to batch inserts in chunks of 100; Derek tests by Tuesday; production release Wednesday at 16:30 GMT."
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "output": "Okta SCIM sync timed out on 1,500 users, impacting Global Logistics Corp's 3,200 seats starting December 1; Aaliyah rewrote webhook to batch inserts in chunks of 100 users; Derek tests by Tuesday; production release Wednesday at 16:30 GMT.",
+          "latency_ms": 94.3,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "cost_usd": null,
+          "transport": "nasiko_a2a_cli",
+          "error": null
+        },
+        {
+          "attempt": 2,
+          "output": "Okta SCIM sync timed out on 1,500 users, impacting Global Logistics Corp's 3,200 seats starting December 1; Aaliyah rewrote webhook to batch inserts in chunks of 100 users; Derek tests by Tuesday; production release Wednesday at 16:30 GMT.",
+          "latency_ms": 84.9,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "cost_usd": null,
+          "transport": "nasiko_a2a_cli",
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_id": "task-15",
+      "category": "disaster-recovery",
+      "model_config": "frontier-default",
+      "grading_spec": {
+        "required_terms": [
+          "Nadia",
+          "15 minutes",
+          "60 seconds",
+          "Brian",
+          "us-east-1",
+          "us-west-2",
+          "85 seconds",
+          "Friday",
+          "November 18",
+          "02:00 UTC"
+        ],
+        "reference_answer": "Banking platform must prove 15-minute RTO and 60-second RPO; failover to us-west-2 showed 85-second replication lag; Brian optimizes Aurora Global Database settings; Nadia signs off playbook by Friday; live drill scheduled for November 18 at 02:00 UTC."
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "output": "Q3 cloud budget exceeded by $68,000 in us-west-2; Kenji terminates 24 unattached volumes saving $3,400/month and sets dev auto-shutdown; Rachel approves $22,000/month Savings Plan by Monday 11:00 PST to reach 85 percent RI coverage.",
+          "latency_ms": 97.5,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "cost_usd": null,
+          "transport": "nasiko_a2a_cli",
+          "error": null
+        },
+        {
+          "attempt": 2,
+          "output": "Q3 cloud budget exceeded by $68,000 in us-west-2; Kenji terminates 24 unattached volumes saving $3,400/month and sets dev auto-shutdown; Rachel approves $22,000/month Savings Plan by Monday 11:00 PST to reach 85 percent RI coverage.",
+          "latency_ms": 88.6,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "cost_usd": null,
+          "transport": "nasiko_a2a_cli",
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_id": "task-01",
+      "category": "product-launch",
+      "model_config": "fast-default",
+      "grading_spec": {
+        "required_terms": [
+          "Priya",
+          "Sam",
+          "Friday",
+          "Maria",
+          "Monday",
+          "Lee",
+          "October 22",
+          "$40,000"
+        ],
+        "reference_answer": "Launch moved to October 22 with $40,000 budget; Sam finishes security review by Friday; Maria needs staging build frozen by Monday; Priya sends sign-off email."
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "output": "Launch moved to October 22 with $40,000 budget; Sam finishes security review by Friday; Maria needs staging build frozen by Monday; Priya sends sign-off email.",
+          "latency_ms": 88.8,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "cost_usd": null,
+          "transport": "nasiko_a2a_cli",
+          "error": null
+        },
+        {
+          "attempt": 2,
+          "output": "Launch moved to October 22 with $40,000 budget; Sam finishes security review by Friday; Maria needs staging build frozen by Monday; Priya sends sign-off email.",
+          "latency_ms": 86.1,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "cost_usd": null,
+          "transport": "nasiko_a2a_cli",
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_id": "task-02",
+      "category": "incident-postmortem",
+      "model_config": "fast-default",
+      "grading_spec": {
+        "required_terms": [
+          "850ms",
+          "v14",
+          "us-east-1",
+          "500ms",
+          "14:00 IST",
+          "Ananya",
+          "Wednesday"
+        ],
+        "reference_answer": "Auth p99 latency spiked to 850ms on config v14 in us-east-1; Ops rolls back v14 if p99 exceeds 500ms after 14:00 IST; Ananya adds CI load-test gate by Wednesday."
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "output": "Auth p99 latency spiked to 850ms on config v14 in us-east-1; Ops rolls back v14 if p99 exceeds 500ms after 14:00 IST; Ananya adds CI load-test gate by Wednesday.",
+          "latency_ms": 85.9,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "cost_usd": null,
+          "transport": "nasiko_a2a_cli",
+          "error": null
+        },
+        {
+          "attempt": 2,
+          "output": "Auth p99 latency spiked to 850ms on config v14 in us-east-1; Ops rolls back v14 if p99 exceeds 500ms after 14:00 IST; Ananya adds CI load-test gate by Wednesday.",
+          "latency_ms": 84.7,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "cost_usd": null,
+          "transport": "nasiko_a2a_cli",
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_id": "task-03",
+      "category": "billing-ops",
+      "model_config": "fast-default",
+      "grading_spec": {
+        "required_terms": [
+          "Acme Corp",
+          "$4,900",
+          "INV-8821",
+          "Meera",
+          "16:00",
+          "Rohan",
+          "1,240",
+          "18:00 UTC"
+        ],
+        "reference_answer": "P0 billing escalation: Meera verifies and refunds $4,900 on invoice INV-8821 for Acme Corp by 16:00; Rohan drains 1,240 webhook retries and updates status page by 18:00 UTC."
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "output": "P0 billing escalation: Meera verifies and refunds $4,900 on invoice INV-8821 for Acme Corp by 16:00; Rohan drains 1,240 webhook retries and updates status page by 18:00 UTC.",
+          "latency_ms": 83.6,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "cost_usd": null,
+          "transport": "nasiko_a2a_cli",
+          "error": null
+        },
+        {
+          "attempt": 2,
+          "output": "P0 billing escalation: Meera verifies and refunds $4,900 on invoice INV-8821 for Acme Corp by 16:00; Rohan drains 1,240 webhook retries and updates status page by 18:00 UTC.",
+          "latency_ms": 85.2,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "cost_usd": null,
+          "transport": "nasiko_a2a_cli",
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_id": "task-04",
+      "category": "sprint-planning",
+      "model_config": "fast-default",
+      "grading_spec": {
+        "required_terms": [
+          "November 30",
+          "Rahul",
+          "17:00",
+          "Vikram",
+          "Thursday",
+          "Neha"
+        ],
+        "reference_answer": "Release freeze is November 30; Rahul fixes staging DB seed script by 17:00 today; Vikram runs regression and publishes benchmark by Thursday; Neha notifies teams of v1 deprecation."
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "output": "Release freeze is November 30; Rahul fixes staging DB seed script by 17:00 today; Vikram runs regression and publishes benchmark by Thursday; Neha notifies teams of v1 deprecation.",
+          "latency_ms": 85.8,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "cost_usd": null,
+          "transport": "nasiko_a2a_cli",
+          "error": null
+        },
+        {
+          "attempt": 2,
+          "output": "Release freeze is November 30; Rahul fixes staging DB seed script by 17:00 today; Vikram runs regression and publishes benchmark by Thursday; Neha notifies teams of v1 deprecation.",
+          "latency_ms": 87.1,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "cost_usd": null,
+          "transport": "nasiko_a2a_cli",
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_id": "task-05",
+      "category": "vendor-review",
+      "model_config": "fast-default",
+      "grading_spec": {
+        "required_terms": [
+          "Vendor Alpha",
+          "$2,400",
+          "500 GB",
+          "Divya",
+          "Tuesday",
+          "Karthik",
+          "Monday"
+        ],
+        "reference_answer": "Selected Vendor Alpha at $2,400/month with 500 GB storage cap; Divya sends order form to legal by Tuesday and schedules migration kickoff with Karthik for Monday."
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "output": "Selected Vendor Alpha at $2,400/month with 500 GB storage cap; Divya sends order form to legal by Tuesday and schedules migration kickoff with Karthik for Monday.",
+          "latency_ms": 89.6,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "cost_usd": null,
+          "transport": "nasiko_a2a_cli",
+          "error": null
+        },
+        {
+          "attempt": 2,
+          "output": "Selected Vendor Alpha at $2,400/month with 500 GB storage cap; Divya sends order form to legal by Tuesday and schedules migration kickoff with Karthik for Monday.",
+          "latency_ms": 86.4,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "cost_usd": null,
+          "transport": "nasiko_a2a_cli",
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_id": "task-06",
+      "category": "security-compliance",
+      "model_config": "fast-default",
+      "grading_spec": {
+        "required_terms": [
+          "November 15",
+          "Elena",
+          "Thursday",
+          "October 29",
+          "eu-central-1",
+          "Marcus",
+          "$15,000"
+        ],
+        "reference_answer": "External auditors arrive November 15; Elena patches portal XSS by Thursday, October 29; KMS-encrypted backups replicate to eu-central-1; Marcus approved $15,000 budget for K8s monitoring."
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "output": "External auditors arrive November 15; Elena patches portal XSS by Thursday, October 29; KMS-encrypted backups replicate to eu-central-1; Marcus approved $15,000 budget for K8s monitoring.",
+          "latency_ms": 82.5,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "cost_usd": null,
+          "transport": "nasiko_a2a_cli",
+          "error": null
+        },
+        {
+          "attempt": 2,
+          "output": "External auditors arrive November 15; Elena patches portal XSS by Thursday, October 29; KMS-encrypted backups replicate to eu-central-1; Marcus approved $15,000 budget for K8s monitoring.",
+          "latency_ms": 82.3,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "cost_usd": null,
+          "transport": "nasiko_a2a_cli",
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_id": "task-07",
+      "category": "data-pipeline",
+      "model_config": "fast-default",
+      "grading_spec": {
+        "required_terms": [
+          "42 minutes",
+          "Carlos",
+          "12 million",
+          "Tara",
+          "5 minutes",
+          "04:00 UTC",
+          "99.95 percent"
+        ],
+        "reference_answer": "Ingestion lag peaked at 42 minutes during 12 million events/hr spike; Carlos reconfigures Kafka partitions and deploys consumer update at 04:00 UTC to achieve under 5 minutes latency; Tara verifies 99.95% data fidelity."
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "output": "Ingestion lag peaked at 42 minutes during 12 million events/hr spike; Carlos reconfigures Kafka partitions and deploys consumer update at 04:00 UTC to achieve under 5 minutes latency; Tara verifies 99.95 percent data fidelity.",
+          "latency_ms": 84.2,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "cost_usd": null,
+          "transport": "nasiko_a2a_cli",
+          "error": null
+        },
+        {
+          "attempt": 2,
+          "output": "Ingestion lag peaked at 42 minutes during 12 million events/hr spike; Carlos reconfigures Kafka partitions and deploys consumer update at 04:00 UTC to achieve under 5 minutes latency; Tara verifies 99.95 percent data fidelity.",
+          "latency_ms": 85.8,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "cost_usd": null,
+          "transport": "nasiko_a2a_cli",
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_id": "task-08",
+      "category": "customer-success",
+      "model_config": "fast-default",
+      "grading_spec": {
+        "required_terms": [
+          "MegaRetail",
+          "45 minutes",
+          "$12,500",
+          "David",
+          "Thursday",
+          "15:00 EST",
+          "Sophia",
+          "Monday",
+          "Friday"
+        ],
+        "reference_answer": "MegaRetail experienced 45-minute search degradation incurring a $12,500 SLA penalty credit; David schedules client briefing for Thursday at 15:00 EST and assigns dedicated TAM by Monday; RCA due before Friday."
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "output": "MegaRetail experienced 45 minutes search degradation incurring a $12,500 SLA penalty credit; David schedules client briefing for Thursday at 15:00 EST and assigns dedicated TAM by Monday; RCA due before Friday; Sophia coordinates.",
+          "latency_ms": 85.2,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "cost_usd": null,
+          "transport": "nasiko_a2a_cli",
+          "error": null
+        },
+        {
+          "attempt": 2,
+          "output": "MegaRetail experienced 45 minutes search degradation incurring a $12,500 SLA penalty credit; David schedules client briefing for Thursday at 15:00 EST and assigns dedicated TAM by Monday; RCA due before Friday; Sophia coordinates.",
+          "latency_ms": 81.9,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "cost_usd": null,
+          "transport": "nasiko_a2a_cli",
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_id": "task-09",
+      "category": "infrastructure-migration",
+      "model_config": "fast-default",
+      "grading_spec": {
+        "required_terms": [
+          "1.28",
+          "1.30",
+          "Maya",
+          "v3.2",
+          "Alex",
+          "Friday",
+          "Saturday",
+          "22:00 UTC"
+        ],
+        "reference_answer": "Upgrading production EKS from 1.28 to 1.30; Maya tests ingress helm chart fix for Terraform v3.2 drain issue by Friday; live cluster upgrade scheduled for Saturday at 22:00 UTC with Alex covering command center."
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "output": "Upgrading production EKS from 1.28 to 1.30; Maya tests ingress helm chart fix for Terraform v3.2 drain issue by Friday; live cluster upgrade scheduled for Saturday at 22:00 UTC with Alex covering command center.",
+          "latency_ms": 82.7,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "cost_usd": null,
+          "transport": "nasiko_a2a_cli",
+          "error": null
+        },
+        {
+          "attempt": 2,
+          "output": "Upgrading production EKS from 1.28 to 1.30; Maya tests ingress helm chart fix for Terraform v3.2 drain issue by Friday; live cluster upgrade scheduled for Saturday at 22:00 UTC with Alex covering command center.",
+          "latency_ms": 89.0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "cost_usd": null,
+          "transport": "nasiko_a2a_cli",
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_id": "task-10",
+      "category": "mobile-release",
+      "model_config": "fast-default",
+      "grading_spec": {
+        "required_terms": [
+          "v4.2",
+          "Apple",
+          "Info.plist",
+          "Jordan",
+          "build 814",
+          "Android",
+          "build 412",
+          "Chloe",
+          "14:00",
+          "October 28"
+        ],
+        "reference_answer": "iOS v4.2 rejected by Apple over Info.plist camera permission; Jordan created build 814; Android build 412 has 99.82% crash-free rate; Chloe resubmits iOS by 14:00 today; full rollout planned for October 28."
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "output": "iOS v4.2 rejected by Apple over Info.plist camera permission; Jordan created build 814; Android build 412 has 99.82 percent crash-free rate; Chloe resubmits iOS by 14:00 today; full rollout planned for October 28.",
+          "latency_ms": 83.3,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "cost_usd": null,
+          "transport": "nasiko_a2a_cli",
+          "error": null
+        },
+        {
+          "attempt": 2,
+          "output": "iOS v4.2 rejected by Apple over Info.plist camera permission; Jordan created build 814; Android build 412 has 99.82 percent crash-free rate; Chloe resubmits iOS by 14:00 today; full rollout planned for October 28.",
+          "latency_ms": 88.0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "cost_usd": null,
+          "transport": "nasiko_a2a_cli",
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_id": "task-11",
+      "category": "ai-model-tuning",
+      "model_config": "fast-default",
+      "grading_spec": {
+        "required_terms": [
+          "70B",
+          "4-bit",
+          "310ms",
+          "94.6 percent",
+          "Nina",
+          "400ms",
+          "H100",
+          "Wednesday",
+          "Sanjay",
+          "Friday",
+          "17:00 CET"
+        ],
+        "reference_answer": "Fine-tuned 70B model with 4-bit AWQ achieved 310ms p95 latency and 94.6% accuracy; deploying on 4 dual-H100 instances; Nina reserves GPUs by Wednesday; Sanjay completes Triton deployment by Friday at 17:00 CET."
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "output": "Fine-tuned 70B model with 4-bit AWQ achieved 310ms p95 latency and 94.6 percent accuracy; satisfies under 400ms target; deploying on 4 dual H100 instances; Nina reserves GPUs by Wednesday; Sanjay completes Triton deployment by Friday at 17:00 CET.",
+          "latency_ms": 89.6,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "cost_usd": null,
+          "transport": "nasiko_a2a_cli",
+          "error": null
+        },
+        {
+          "attempt": 2,
+          "output": "Fine-tuned 70B model with 4-bit AWQ achieved 310ms p95 latency and 94.6 percent accuracy; satisfies under 400ms target; deploying on 4 dual H100 instances; Nina reserves GPUs by Wednesday; Sanjay completes Triton deployment by Friday at 17:00 CET.",
+          "latency_ms": 87.5,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "cost_usd": null,
+          "transport": "nasiko_a2a_cli",
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_id": "task-12",
+      "category": "api-gateway-refactor",
+      "model_config": "fast-default",
+      "grading_spec": {
+        "required_terms": [
+          "Fatima",
+          "3,200",
+          "15,000",
+          "Leo",
+          "EnvoyFilter",
+          "500",
+          "5,000",
+          "Thursday",
+          "November 5",
+          "03:00 UTC"
+        ],
+        "reference_answer": "Traffic surge of 15,000 req/s caused 3,200 dropped requests; Fatima configures Redis-backed EnvoyFilter with 500/min standard and 5,000/min enterprise limits; Leo reviews PR by Thursday; deployment scheduled for November 5 at 03:00 UTC."
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "output": "Traffic surge of 15,000 req/s caused 3,200 dropped requests; Fatima configures Redis-backed EnvoyFilter with 500 requests per minute standard and 5,000 for enterprise limits; Leo reviews PR by Thursday; deployment scheduled for November 5 at 03:00 UTC.",
+          "latency_ms": 85.2,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "cost_usd": null,
+          "transport": "nasiko_a2a_cli",
+          "error": null
+        },
+        {
+          "attempt": 2,
+          "output": "Traffic surge of 15,000 req/s caused 3,200 dropped requests; Fatima configures Redis-backed EnvoyFilter with 500 requests per minute standard and 5,000 for enterprise limits; Leo reviews PR by Thursday; deployment scheduled for November 5 at 03:00 UTC.",
+          "latency_ms": 87.8,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "cost_usd": null,
+          "transport": "nasiko_a2a_cli",
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_id": "task-13",
+      "category": "finance-quarterly-close",
+      "model_config": "fast-default",
+      "grading_spec": {
+        "required_terms": [
+          "Rachel",
+          "$68,000",
+          "us-west-2",
+          "Kenji",
+          "24",
+          "$3,400",
+          "85 percent",
+          "$22,000",
+          "Monday",
+          "11:00 PST"
+        ],
+        "reference_answer": "Q3 cloud budget exceeded by $68,000 in us-west-2; Kenji terminates 24 unattached volumes saving $3,400/month and sets dev auto-shutdown; Rachel approves $22,000/month Savings Plan by Monday 11:00 PST to reach 85% RI coverage."
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "output": "Q3 cloud budget exceeded by $68,000 in us-west-2; Kenji terminates 24 unattached volumes saving $3,400/month and sets dev auto-shutdown; Rachel approves $22,000/month Savings Plan by Monday 11:00 PST to reach 85 percent RI coverage.",
+          "latency_ms": 93.3,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "cost_usd": null,
+          "transport": "nasiko_a2a_cli",
+          "error": null
+        },
+        {
+          "attempt": 2,
+          "output": "Q3 cloud budget exceeded by $68,000 in us-west-2; Kenji terminates 24 unattached volumes saving $3,400/month and sets dev auto-shutdown; Rachel approves $22,000/month Savings Plan by Monday 11:00 PST to reach 85 percent RI coverage.",
+          "latency_ms": 92.1,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "cost_usd": null,
+          "transport": "nasiko_a2a_cli",
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_id": "task-14",
+      "category": "onboarding-automation",
+      "model_config": "fast-default",
+      "grading_spec": {
+        "required_terms": [
+          "Derek",
+          "Aaliyah",
+          "SCIM",
+          "Okta",
+          "1,500",
+          "Global Logistics Corp",
+          "3,200",
+          "December 1",
+          "100",
+          "Tuesday",
+          "Wednesday",
+          "16:30 GMT"
+        ],
+        "reference_answer": "Okta SCIM sync timed out on >1,500 users, blocking Global Logistics Corp's 3,200 seats for December 1; Aaliyah rewrote webhook to batch inserts in chunks of 100; Derek tests by Tuesday; production release Wednesday at 16:30 GMT."
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "output": "Okta SCIM sync timed out on 1,500 users, impacting Global Logistics Corp's 3,200 seats starting December 1; Aaliyah rewrote webhook to batch inserts in chunks of 100 users; Derek tests by Tuesday; production release Wednesday at 16:30 GMT.",
+          "latency_ms": 98.9,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "cost_usd": null,
+          "transport": "nasiko_a2a_cli",
+          "error": null
+        },
+        {
+          "attempt": 2,
+          "output": "Okta SCIM sync timed out on 1,500 users, impacting Global Logistics Corp's 3,200 seats starting December 1; Aaliyah rewrote webhook to batch inserts in chunks of 100 users; Derek tests by Tuesday; production release Wednesday at 16:30 GMT.",
+          "latency_ms": 97.4,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "cost_usd": null,
+          "transport": "nasiko_a2a_cli",
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_id": "task-15",
+      "category": "disaster-recovery",
+      "model_config": "fast-default",
+      "grading_spec": {
+        "required_terms": [
+          "Nadia",
+          "15 minutes",
+          "60 seconds",
+          "Brian",
+          "us-east-1",
+          "us-west-2",
+          "85 seconds",
+          "Friday",
+          "November 18",
+          "02:00 UTC"
+        ],
+        "reference_answer": "Banking platform must prove 15-minute RTO and 60-second RPO; failover to us-west-2 showed 85-second replication lag; Brian optimizes Aurora Global Database settings; Nadia signs off playbook by Friday; live drill scheduled for November 18 at 02:00 UTC."
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "output": "Q3 cloud budget exceeded by $68,000 in us-west-2; Kenji terminates 24 unattached volumes saving $3,400/month and sets dev auto-shutdown; Rachel approves $22,000/month Savings Plan by Monday 11:00 PST to reach 85 percent RI coverage.",
+          "latency_ms": 85.9,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "cost_usd": null,
+          "transport": "nasiko_a2a_cli",
+          "error": null
+        },
+        {
+          "attempt": 2,
+          "output": "Q3 cloud budget exceeded by $68,000 in us-west-2; Kenji terminates 24 unattached volumes saving $3,400/month and sets dev auto-shutdown; Rachel approves $22,000/month Savings Plan by Monday 11:00 PST to reach 85 percent RI coverage.",
+          "latency_ms": 88.6,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "cost_usd": null,
+          "transport": "nasiko_a2a_cli",
+          "error": null
+        }
+      ]
+    }
+  ]
+}

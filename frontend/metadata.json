@@ -1,0 +1,6 @@
+{
+  "name": "NASIKO — A2A Eval-Driven Auto-Router",
+  "description": "Eval-driven A2A v0.3.0 auto-routing control plane, cascade fallback simulator, enterprise cost savings calculator, and statistical deploy gate.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
